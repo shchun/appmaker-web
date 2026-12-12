@@ -25,7 +25,7 @@
     .hero { position: relative; color: #fff; text-align: center;
             background: linear-gradient(135deg, #ff5e87, #ff9a3d, #ffd14a);
             padding: 104px 20px 128px; overflow: hidden; }
-    .hero::after { content: ""; position: absolute; inset: 0;
+    .hero::after { content: ""; position: absolute; inset: 0; pointer-events: none;
             background: radial-gradient(ellipse 95% 75% at 50% 25%, rgba(255,120,90,.22), rgba(0,0,0,0) 60%); }
     .language-switch { position: absolute; top: 16px; right: 16px; display: flex; gap: 6px; }
     .language-switch[hidden], html[lang="en"] [data-lang="ko"], html[lang="ko"] [data-lang="en"] { display: none; }
