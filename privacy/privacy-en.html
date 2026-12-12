@@ -63,7 +63,18 @@
   <ul>
     <li><strong>Coffigo</strong> — an existing app covered by the general policy</li>
     <li><strong>Domado Timer</strong> — Android package: <code>com.precipi.pomodoro</code>, including the related web timer</li>
+    <li><strong>PickDoll (다뽑아인형)</strong> — Android package: <code>com.precipi.pickdoll</code></li>
   </ul>
+
+  <h2>Data Processing in PickDoll</h2>
+  <table>
+    <tr><th>Category</th><th>Processing</th></tr>
+    <tr><td>Device storage</td><td>The game stores progress, collection records, achievement progress and game settings on your device. Guest play is available without signing in to Google Play Games.</td></tr>
+    <tr><td>Google Play Games</td><td>If you sign in, the game uses the player identifier from Google Play Games to separate progress by account. Achievement progress and collection save data are sent to Google LLC through Google Play Games to record achievements and synchronize cloud saves.</td></tr>
+    <tr><td>Optional usage analytics</td><td>In versions offering analytics, collection is off by default. If you turn on usage analytics in Settings, we send the names of round-start, grab-attempt and prize-collection events to Google Analytics for Firebase to improve the game. Google LLC's SDK can also handle standard analytics information such as an app instance identifier, app and device information, and session and usage events. The game does not attach account IDs or save records to these game events. Advertising ID collection and ad personalization signals are disabled in the SDK.</td></tr>
+    <tr><td>Retention and deletion</td><td>Clear the app's device storage to remove local records. You can manage game data stored by Google through Google Play Games data controls. Turning off analytics stops future collection. Data already sent is subject to the Google Analytics property's retention and deletion settings and is not deleted by turning off analytics or clearing app storage. Send privacy requests, including access or deletion requests, to the email address below.</td></tr>
+  </table>
+  <p>For details about Google's data handling, see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
 
   <h2>Data Processing in Domado Timer</h2>
   <table>
