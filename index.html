@@ -27,12 +27,7 @@
             padding: 104px 20px 128px; overflow: hidden; }
     .hero::after { content: ""; position: absolute; inset: 0;
             background: radial-gradient(ellipse 95% 75% at 50% 25%, rgba(255,120,90,.22), rgba(0,0,0,0) 60%); }
-    .language-switch { position: absolute; top: 16px; right: 16px; display: flex; gap: 6px; }
-    .language-switch[hidden], html[lang="en"] [data-lang="ko"], html[lang="ko"] [data-lang="en"] { display: none; }
-    .language-switch button { min-height: 44px; padding: 0 12px; border: 1px solid #70233d; border-radius: 8px; background: #fff; color: #70233d; font: inherit; font-weight: 600; cursor: pointer; }
-    .language-switch button[aria-pressed="true"] { background: #70233d; color: #fff; }
-    .language-switch button:focus-visible { outline: 2px solid #321728; outline-offset: 2px; }
-    .hero > :not(.language-switch) { position: relative; z-index: 1; }
+    .hero > * { position: relative; z-index: 1; }
     .logo { display: inline-flex; align-items: center; justify-content: center; width: 84px; height: 84px; border-radius: 22px; background: linear-gradient(135deg, #ff5e87, #ff9a6c); color: #fff; font-size: 2.3rem; font-weight: 700; margin-bottom: 18px; box-shadow: 0 14px 30px rgba(0,0,0,.5); }
     h1 { font-size: 2.4rem; margin: 0; letter-spacing: -.5px; text-shadow: 0 2px 14px rgba(0,0,0,.5); }
     .tagline { color: #ffe3d6; font-size: 1.12rem; margin-top: 10px; opacity: .95; text-shadow: 0 1px 8px rgba(0,0,0,.4); }
@@ -56,102 +51,65 @@
 </head>
 <body>
   <header class="hero">
-    <div class="language-switch" role="group" hidden>
-      <button type="button" lang="ko" aria-pressed="false">한국어</button>
-      <button type="button" lang="en" aria-pressed="true">English</button>
-    </div>
     <div class="logo">P</div>
     <h1>Precipi.com</h1>
-    <p class="tagline"><span data-lang="en">An independent app studio</span><span data-lang="ko">독립 앱 스튜디오</span></p>
+    <p class="tagline">An independent app studio</p>
   </header>
 
   <main class="wrap">
-  <h2><span data-lang="en">About</span><span data-lang="ko">소개</span></h2>
-  <p data-lang="en"><strong>Precipi.com</strong> is an independent studio that designs and operates mobile applications.
+  <h2>About</h2>
+  <p><strong>Precipi.com</strong> is an independent studio that designs and operates mobile applications.
   This page provides our official seller information, the apps we publish, and our policies.</p>
-  <p data-lang="ko"><strong>Precipi.com</strong>은 모바일 앱을 개발하고 운영하는 독립 스튜디오입니다. 이 페이지에서 판매자 정보, 앱 목록, 정책을 확인할 수 있습니다.</p>
 
-  <h2><span data-lang="en">Seller Information</span><span data-lang="ko">판매자 정보</span></h2>
+  <h2>Seller Information</h2>
   <table>
-    <tr><th><span data-lang="en">Seller / Operator</span><span data-lang="ko">판매자 / 운영자</span></th><td>Precipi.com</td></tr>
-    <tr><th><span data-lang="en">Contact email</span><span data-lang="ko">이메일</span></th><td><a href="mailto:polarbear@precipi.com">polarbear@precipi.com</a></td></tr>
-    <tr><th><span data-lang="en">Support &amp; inquiries</span><span data-lang="ko">고객 지원 및 문의</span></th><td><span data-lang="en">Please reach us by email for any questions about our apps, purchases, or your data.</span><span data-lang="ko">앱, 구매 또는 개인정보 관련 문의는 이메일로 보내 주세요.</span></td></tr>
+    <tr><th>Seller / Operator</th><td>Precipi.com</td></tr>
+    <tr><th>Contact email</th><td><a href="mailto:polarbear@precipi.com">polarbear@precipi.com</a></td></tr>
+    <tr><th>Support &amp; inquiries</th><td>Please reach us by email for any questions about our apps, purchases, or your data.</td></tr>
   </table>
 
-  <h2><span data-lang="en">Our Apps</span><span data-lang="ko">앱 목록</span></h2>
+  <h2>Our Apps</h2>
   <ul class="apps">
     <li>
-      <img class="icon" src="./icons/coffigo.svg" alt="" width="48" height="48">
+      <img class="icon" src="./icons/coffigo.svg" alt="Coffigo app icon" width="48" height="48">
       <div class="info">
         <div class="name">Coffigo</div>
-        <div class="desc"><span data-lang="en">Mobile app by Precipi.com</span><span data-lang="ko">Precipi.com의 모바일 앱</span></div>
+        <div class="desc">Mobile app by Precipi.com</div>
       </div>
     </li>
     <li>
-      <img class="icon" src="./icons/domado-timer.png" alt="" width="48" height="48">
+      <img class="icon" src="./icons/domado-timer.png" alt="Domado Timer app icon" width="48" height="48">
       <div class="info">
         <div class="name">Domado Timer</div>
-        <div class="desc"><span data-lang="en">A visual Pomodoro timer for focused work and restful breaks.</span><span data-lang="ko">집중과 휴식을 돕는 시각형 뽀모도로 타이머입니다.</span></div>
+        <div class="desc">A visual Pomodoro timer for focused work and restful breaks.</div>
       </div>
     </li>
     <li>
       <img class="icon" src="./icons/pickdoll.png" alt="" width="48" height="48">
       <div class="info">
         <div class="name"><span lang="ko">다뽑아인형</span> (PickDoll)</div>
-        <div class="desc"><span data-lang="en">An arcade claw machine game. Grab plush toys and fill your collection.</span><span data-lang="ko">집게로 인형을 뽑아 도감을 채우는 오락실 인형뽑기 게임입니다.</span></div>
+        <div class="desc">An arcade claw machine game. Grab plush toys and fill your collection.</div>
       </div>
     </li>
     <!-- Add more apps by copying a <li> block and swapping the icon (./icons/<app>.svg), name, and desc. -->
   </ul>
 
-  <h2><span data-lang="en">Policies</span><span data-lang="ko">정책</span></h2>
+  <h2>Policies</h2>
   <div class="links">
-    <a href="./privacy/privacy-en.html" lang="en">Privacy Policy (English)</a>
-    <a href="./privacy/privacy.html" lang="ko">개인정보처리방침 (한국어)</a>
+    <a href="./privacy/privacy-en.html">Privacy Policy (English)</a>
+    <a href="./privacy/privacy.html">개인정보처리방침 (한국어)</a>
   </div>
 
-  <h2><span data-lang="en">Contact</span><span data-lang="ko">문의</span></h2>
-  <p><span data-lang="en">For any inquiries, please contact:</span><span data-lang="ko">궁금한 점은 아래 연락처로 문의해 주세요.</span></p>
+  <h2>Contact</h2>
+  <p>For any inquiries, please contact:</p>
   <ul>
-    <li><span data-lang="en">Operator</span><span data-lang="ko">운영자</span> · Precipi.com</li>
-    <li><span data-lang="en">Email</span><span data-lang="ko">이메일</span> · <a href="mailto:polarbear@precipi.com">polarbear@precipi.com</a></li>
+    <li>Operator: Precipi.com</li>
+    <li>Email: <a href="mailto:polarbear@precipi.com">polarbear@precipi.com</a></li>
   </ul>
 
   <footer>
     <p>© 2026 Precipi.com</p>
   </footer>
   </main>
-  <script>
-    const languageSwitch = document.querySelector('.language-switch');
-    const languageButtons = languageSwitch.querySelectorAll('button');
-    const languageKey = 'precipi-home-language';
-
-    function setLanguage(language) {
-      document.documentElement.lang = language;
-      languageSwitch.setAttribute('aria-label', language === 'ko' ? '언어 선택' : 'Choose language');
-      for (const button of languageButtons) {
-        button.setAttribute('aria-pressed', String(button.lang === language));
-      }
-    }
-
-    let savedLanguage;
-    try {
-      savedLanguage = localStorage.getItem(languageKey);
-    } catch {
-      // Language switching still works when storage is unavailable.
-    }
-    setLanguage(savedLanguage === 'ko' ? 'ko' : 'en');
-    for (const button of languageButtons) {
-      button.addEventListener('click', () => {
-        setLanguage(button.lang);
-        try {
-          localStorage.setItem(languageKey, button.lang);
-        } catch {
-          // Keep the current selection for this page visit.
-        }
-      });
-    }
-    languageSwitch.hidden = false;
-  </script>
 </body>
 </html>
