@@ -45,6 +45,8 @@
     .apps { list-style: none; padding: 0; margin: 1em 0; display: grid; gap: 12px; }
     .apps li { display: flex; align-items: center; gap: 14px; border: 1px solid #eee; border-radius: 12px; padding: 14px 16px; }
     .apps .icon { flex: 0 0 auto; width: 48px; height: 48px; border-radius: 12px; display: block; object-fit: cover; }
+    .apps .store-link { flex: 0 0 48px; border-radius: 12px; }
+    .apps .store-link:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
     .apps .info { flex: 1 1 auto; }
     .apps .name { font-weight: 600; }
     .apps .desc { color: #666; font-size: .92rem; }
@@ -81,14 +83,14 @@
   <h2><span data-lang="en">Our Apps</span><span data-lang="ko">앱 목록</span></h2>
   <ul class="apps">
     <li>
-      <img class="icon" src="./icons/coffigo.svg" alt="" width="48" height="48">
+      <a class="store-link" href="https://play.google.com/store/apps/details?id=com.precipi.coffigo" aria-label="Coffigo — Google Play"><img class="icon" src="./icons/coffigo.svg" alt="" width="48" height="48"></a>
       <div class="info">
         <div class="name">Coffigo</div>
         <div class="desc"><span data-lang="en">Mobile app by Precipi.com</span><span data-lang="ko">Precipi.com의 모바일 앱</span></div>
       </div>
     </li>
     <li>
-      <img class="icon" src="./icons/domado-timer.png" alt="" width="48" height="48">
+      <a class="store-link" href="https://play.google.com/store/apps/details?id=com.precipi.pomodoro" aria-label="Domado Timer — Google Play"><img class="icon" src="./icons/domado-timer.png" alt="" width="48" height="48"></a>
       <div class="info">
         <div class="name">Domado Timer</div>
         <div class="desc"><span data-lang="en">A visual Pomodoro timer for focused work and restful breaks.</span><span data-lang="ko">집중과 휴식을 돕는 시각형 뽀모도로 타이머입니다.</span></div>
